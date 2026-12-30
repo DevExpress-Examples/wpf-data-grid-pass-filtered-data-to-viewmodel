@@ -29,7 +29,7 @@
                 <dxg:TableView ShowAutoFilterRow="True" />
             </dxg:GridControl.View>
         </dxg:GridControl>
-        <dxg:GridControl AutoPopulateColumns="True" ItemsSource="{Binding VisibleData}" Grid.Row="1" Grid.Column="1">
+        <dxg:GridControl AutoGenerateColumns="AddNew" ItemsSource="{Binding VisibleData}" Grid.Row="1" Grid.Column="1">
             <dxg:GridControl.View>
                 <dxg:TableView />
             </dxg:GridControl.View>
